@@ -1,0 +1,53 @@
+from PyQt6 import QtCore, QtGui, QtWidgets
+
+
+class Ui_Form1(object):
+    def setupUi(self, Form1):
+        Form1.setObjectName("Form1")
+        Form1.setWindowModality(QtCore.Qt.WindowModality.WindowModal)
+        Form1.resize(700, 700)
+        sizePolicy = QtWidgets.QSizePolicy(QtWidgets.QSizePolicy.Policy.Fixed, QtWidgets.QSizePolicy.Policy.Fixed)
+        sizePolicy.setHorizontalStretch(0)
+        sizePolicy.setVerticalStretch(0)
+        sizePolicy.setHeightForWidth(Form1.sizePolicy().hasHeightForWidth())
+        Form1.setSizePolicy(sizePolicy)
+        Form1.setMinimumSize(QtCore.QSize(700, 700))
+        Form1.setMaximumSize(QtCore.QSize(700, 700))
+        self.formLayoutWidget = QtWidgets.QWidget(parent=Form1)
+        self.formLayoutWidget.setGeometry(QtCore.QRect(10, 0, 681, 691))
+        self.formLayoutWidget.setObjectName("formLayoutWidget")
+        self.formLayout = QtWidgets.QFormLayout(self.formLayoutWidget)
+        self.formLayout.setContentsMargins(0, 0, 0, 0)
+        self.formLayout.setObjectName("formLayout")
+        self.textNoteEdit = QtWidgets.QPlainTextEdit(parent=self.formLayoutWidget)
+        self.textNoteEdit.setObjectName("textNoteEdit")
+        self.formLayout.setWidget(2, QtWidgets.QFormLayout.ItemRole.FieldRole, self.textNoteEdit)
+        self.nameNoteEdit = QtWidgets.QLineEdit(parent=self.formLayoutWidget)
+        self.nameNoteEdit.setObjectName("nameNoteEdit")
+        self.formLayout.setWidget(0, QtWidgets.QFormLayout.ItemRole.FieldRole, self.nameNoteEdit)
+        self.tagNoteEdit = QtWidgets.QLineEdit(parent=self.formLayoutWidget)
+        self.tagNoteEdit.setObjectName("tagNoteEdit")
+        self.formLayout.setWidget(1, QtWidgets.QFormLayout.ItemRole.FieldRole, self.tagNoteEdit)
+        self.label = QtWidgets.QLabel(parent=self.formLayoutWidget)
+        self.label.setObjectName("label")
+        self.formLayout.setWidget(0, QtWidgets.QFormLayout.ItemRole.LabelRole, self.label)
+        self.label_2 = QtWidgets.QLabel(parent=self.formLayoutWidget)
+        self.label_2.setObjectName("label_2")
+        self.formLayout.setWidget(1, QtWidgets.QFormLayout.ItemRole.LabelRole, self.label_2)
+        self.label_3 = QtWidgets.QLabel(parent=self.formLayoutWidget)
+        self.label_3.setObjectName("label_3")
+        self.formLayout.setWidget(2, QtWidgets.QFormLayout.ItemRole.LabelRole, self.label_3)
+        self.saveButton = QtWidgets.QPushButton(parent=self.formLayoutWidget)
+        self.saveButton.setObjectName("saveButton")
+        self.formLayout.setWidget(3, QtWidgets.QFormLayout.ItemRole.SpanningRole, self.saveButton)
+
+        self.retranslateUi(Form1)
+        QtCore.QMetaObject.connectSlotsByName(Form1)
+
+    def retranslateUi(self, Form1):
+        _translate = QtCore.QCoreApplication.translate
+        Form1.setWindowTitle(_translate("Form1", "Редактирование заметки"))
+        self.label.setText(_translate("Form1", "Название"))
+        self.label_2.setText(_translate("Form1", "Тэг"))
+        self.label_3.setText(_translate("Form1", "Содержание"))
+        self.saveButton.setText(_translate("Form1", "Сохранить изменения"))
